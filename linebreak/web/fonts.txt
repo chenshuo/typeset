@@ -12,8 +12,8 @@
 https://cdn.jsdelivr.net/gh/takushun-wu/WenYuanFonts@3e2abb78495a6649c9d78969a5c03435ee47c02d/otf/WenYuanSerifSC-Regular.otf af8299d94437fe61ff87d5404ba135a8db5ce3e2f546e9686ac09dc67d47d71f
 https://cdn.jsdelivr.net/gh/takushun-wu/WenYuanFonts@3e2abb78495a6649c9d78969a5c03435ee47c02d/otf/WenYuanSansSC-Regular.otf 0bd8b23a0dbcfff01e70c66a41e31dca97267cd5507c01eae25387da005c96fc
 
-# https://github.com/daizhige-org/kaiyuan-kai v0.0.1, Arphic Public License
-https://cdn.jsdelivr.net/gh/daizhige-org/kaiyuan-kai@fc168e3ddfe08c5331d428c5abb75d8d505b16cb/kaiyuan-kai-sc.ttf 43ce859d97e139b8582fcd9bb3f0438f9937e3476761f86c268969ac2f7240fa
+# https://github.com/daizhige-org/kaiyuan-kai v0.0.3, Arphic Public License
+https://cdn.jsdelivr.net/gh/daizhige-org/kaiyuan-kai@65cde21db41f69f91730365640a5b14e81a79393/kaiyuan-kai-sc.ttf 90695b9eae0ea82b247bdf462836398b2e6fc3f380af432eda452f220e4183a3
 
 # https://github.com/lxgw/LxgwWenKai-Lite v1.530, SIL Open Font License 1.1
 # The full LxgwWenKai is 26 MB, too large for jsDelivr.
